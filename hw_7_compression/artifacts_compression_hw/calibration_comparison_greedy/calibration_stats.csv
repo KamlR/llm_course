@@ -1,0 +1,3 @@
+calibration,n,total_tokens,mean_tokens,max_tokens
+massive,256,3261,12.73828125,37
+wikitext,256,41227,161.04296875,512

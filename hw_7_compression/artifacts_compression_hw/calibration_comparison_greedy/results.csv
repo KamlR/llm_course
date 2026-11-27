@@ -1,0 +1,4 @@
+run,method,calibration,path,evaluation_protocol,quality,intent_accuracy,slot_micro_f1,frame_exact_match,valid_json_rate,n,quality_delta_vs_baseline
+baseline,dense,none,/home/edu/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218,explicit_greedy_v2,0.28351873536299765,0.375,0.1920374707259953,0.10546875,0.5234375,256,0.0
+gptq_w4a16_massive,GPTQ,massive,/home/edu/hw7_compression_mavletova/artifacts_compression_hw/quantization/gptq_w4a16_massive,explicit_greedy_v2,0.17675046992481203,0.203125,0.15037593984962405,0.0390625,0.29296875,256,-0.10676826543818563
+gptq_w4a16_wikitext,GPTQ,wikitext,/home/edu/hw7_compression_mavletova/artifacts_compression_hw/quantization/gptq_w4a16_wikitext,explicit_greedy_v2,0.2795630151098901,0.37890625,0.18021978021978022,0.078125,0.546875,256,-0.003955720253107531

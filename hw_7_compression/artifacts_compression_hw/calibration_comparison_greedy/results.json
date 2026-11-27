@@ -1,0 +1,41 @@
+[
+  {
+    "run": "baseline",
+    "method": "dense",
+    "calibration": "none",
+    "path": "/home/edu/.cache/huggingface/hub/models--Qwen--Qwen3-8B/snapshots/b968826d9c46dd6066d109eabc6255188de91218",
+    "evaluation_protocol": "explicit_greedy_v2",
+    "quality": 0.28351873536299765,
+    "intent_accuracy": 0.375,
+    "slot_micro_f1": 0.1920374707259953,
+    "frame_exact_match": 0.10546875,
+    "valid_json_rate": 0.5234375,
+    "n": 256
+  },
+  {
+    "run": "gptq_w4a16_massive",
+    "method": "GPTQ",
+    "calibration": "massive",
+    "path": "/home/edu/hw7_compression_mavletova/artifacts_compression_hw/quantization/gptq_w4a16_massive",
+    "evaluation_protocol": "explicit_greedy_v2",
+    "quality": 0.17675046992481203,
+    "intent_accuracy": 0.203125,
+    "slot_micro_f1": 0.15037593984962405,
+    "frame_exact_match": 0.0390625,
+    "valid_json_rate": 0.29296875,
+    "n": 256
+  },
+  {
+    "run": "gptq_w4a16_wikitext",
+    "method": "GPTQ",
+    "calibration": "wikitext",
+    "path": "/home/edu/hw7_compression_mavletova/artifacts_compression_hw/quantization/gptq_w4a16_wikitext",
+    "evaluation_protocol": "explicit_greedy_v2",
+    "quality": 0.2795630151098901,
+    "intent_accuracy": 0.37890625,
+    "slot_micro_f1": 0.18021978021978022,
+    "frame_exact_match": 0.078125,
+    "valid_json_rate": 0.546875,
+    "n": 256
+  }
+]
